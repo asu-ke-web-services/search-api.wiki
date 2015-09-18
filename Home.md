@@ -1,2 +1,2 @@
-[Documentation](documentation)
-[Meeting Notes](meeting-notes)
+- [Documentation](documentation)
+- [Meeting Notes](meeting-notes)
