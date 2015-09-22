@@ -12,6 +12,7 @@
  * Coveralls
  * [Nectary](https://github.com/gios-asu/nectary)
 * Problem statement and discussion
+ * [Initial Design](https://github.com/gios-asu/search-api/wiki/documentation)
  * [Stanford's NLP algorithm](http://nlp.stanford.edu/software/CRF-NER.shtml)
  * [Apache Solr](https://en.wikipedia.org/wiki/Apache_Solr)
 * Open Discussion and Questions
