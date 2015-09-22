@@ -10,6 +10,7 @@
  * PHP
  * TravisCI
  * Coveralls
+ * Coding standards
  * [Nectary](https://github.com/gios-asu/nectary)
 * Problem statement and discussion
  * [Initial Design](https://github.com/gios-asu/search-api/wiki/documentation)
@@ -18,12 +19,13 @@
 * Open Discussion and Questions
 * Next Meeting plan
 
-# Notes
+
+# Action Items
+* Learn some PHP basics 
+ * [PHP the right way](http://www.phptherightway.com/)
+ * [WordPress Coding Standards](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/)
+ * [PHP_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) is what we use to test our code against the coding standards.
+* Read about NLP & SOLR, you should have a basic understanding and have seen some examples of its use.
 
 # Next Meeting
-* PHP basics 
- * Composer 
- * Coding standards (wordpress)
-* NLP & SOLR understanding/examples
-* Next week same time
 * Walk through of a Git Workflow 
