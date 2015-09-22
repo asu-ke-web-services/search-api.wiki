@@ -26,3 +26,4 @@
  * Coding standards (wordpress)
 * NLP & SOLR understanding/examples
 * Next week same time
+* Walk through of a Git Workflow 
