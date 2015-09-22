@@ -21,3 +21,8 @@
 # Notes
 
 # Next Meeting
+* PHP basics 
+ * Composer 
+ * Coding standards (wordpress)
+* NLP & SOLR understanding/examples
+* Next week same time
