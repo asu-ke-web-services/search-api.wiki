@@ -5,3 +5,5 @@ The search engine will take in a `Request` and return a `Response`. The api will
 When a `Request` is received, a `Search Strategy` is picked. The `Strategy` may include running the `Request` through a `Tagger`. The `Tagger` interface may return `Coordinates`, which would then need to be processed through a `Geo Code Mapper` in order to get the name:`String` of the given `Coordinates`. Any text will then need to be mapped through a `Text Mapper` in order to get synonyms for the given text.
 
 Once a `Request` has been transformed into a series of keywords:`array<String>` consisting of places, names, organizations and their synonyms, the series of keywords will be passed to a `Search` interface that will pull related documents from SOLR.
+
+![gios-tagger-11](https://cloud.githubusercontent.com/assets/412382/10029288/e2860f88-6125-11e5-8b4b-efaeef6932f8.jpg)
