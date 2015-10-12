@@ -11,3 +11,8 @@ This page contains links and tutorials on many aspects of the development proces
 * [Git-Flow | How it's used and why you should](http://www.devops-blog.net/git/git-flow-how-its-used-and-why-you-should)
 * [Git Rebase Considered Harmful](http://changelog.complete.org/archives/586-rebase-considered-harmful)
 * [9-30-2015 Git Better.pdf](https://github.com/gios-asu/sustainability-game/files/5397/9-30-2015.Git.Better.pdf)
+
+# Design Patterns - [Software Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
+ * [Javascript Design Patters Book](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
+ * The most useful patterns to know for this project: Strategy, Factory, Singleton, Facade, Chain of Responsibility
+![designpatternrelationships](https://cloud.githubusercontent.com/assets/295804/10431641/0cfee04c-70bb-11e5-8529-40043b2a911b.png)
