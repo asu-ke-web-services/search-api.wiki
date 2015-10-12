@@ -1,0 +1,6 @@
+# Agenda 
+* Present system designs - how should this search engine work? What are some edge cases or confusing aspects of this project?
+* Automated checks for Coding Standards and Testing 
+* Questions?
+
+
