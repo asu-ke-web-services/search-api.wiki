@@ -6,6 +6,8 @@
 * Prophets
 
 # Meeting Notes
-
+* Does everyone have a working version of the repo on their machine?
+    - Can everyone run PHPSpec?
+    - Can everyone run the Coding Standards?
 
 # Next Meeting
