@@ -2,8 +2,9 @@
 * Code review 
 * Talk about integration problems
 * Testing
-
+* Make sure everyone has their github username and the email address your using on github configured so that way your commits get attributed to you. 
 ```sh
 git config --global user.name "githubusername"
 git config --global user.email "git@git.hub"
 ```
+
