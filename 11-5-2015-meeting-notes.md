@@ -5,6 +5,6 @@
 * Make sure everyone has their github username and the email address your using on github configured so that way your commits get attributed to you. 
 ```sh
 git config --global user.name "githubusername"
-git config --global user.email "git@git.hub"
+git config --global user.email "your-email-address-you-used-with-github@domain.com"
 ```
 
