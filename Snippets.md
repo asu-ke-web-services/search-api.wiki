@@ -12,5 +12,5 @@ Save following as `prepend.php`
 
 	// Other stuff you want here.
 ```
-To use it, run:
+To use it, run *in root of project*:
 `php -d auto_prepend_file=$PWD/prepend.php -a`
