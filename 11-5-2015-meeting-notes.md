@@ -12,3 +12,7 @@ git config --global user.email "your-email-address-you-used-with-github@domain.c
 * phpspec matchers docs: https://phpspec.readthedocs.org/en/latest/cookbook/matchers.html
 
   ***NOTE:*** the doc's might not match the version of phpspec we are running
+
+# Next meeting: Thursday November 12th, 1:30-2:30
+* Everyone should have made a commit and pushed their branch to github
+* Bring questions!
