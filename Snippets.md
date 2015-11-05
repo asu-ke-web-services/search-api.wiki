@@ -3,15 +3,14 @@ Make a nice sandbox with prepend!
 Save following as `prepend.php`
 ```
 <?php
-	include ('src/search-api/search-engine.php');
-	foreach (glob("{src/models/*.php,src/services/*.php,src/providers/*.php}", GLOB_BRACE) as $filename)
-	{
-	    include $filename;
-	}
+
+	require __DIR__ . '/vendor/autoload.php';
 
 	$searchEngine = new SearchApi\SearchEngine();
 	$request = new SearchApi\Models\SearchRequest();
 	$response = $searchEngine->handle_request( $request );
+
+	// Other stuff you want here.
 ```
 To use it, run:
 `php -d auto_prepend_file=$PWD/prepend.php -a`
