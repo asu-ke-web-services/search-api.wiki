@@ -8,3 +8,7 @@ git config --global user.name "githubusername"
 git config --global user.email "your-email-address-you-used-with-github@domain.com"
 ```
 
+# Meeting notes
+* phpspec matchers docs: https://phpspec.readthedocs.org/en/latest/cookbook/matchers.html
+
+  ***NOTE:*** the doc's might not match the version of phpspec we are running
