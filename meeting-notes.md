@@ -1,3 +1,4 @@
+* [November 19, 2015](11-19-2015-meeting-notes)
 * [November 12, 2015](11-12-2015-meeting-notes)
 * [November 5, 2015](11-5-2015-meeting-notes)
 * [October 27, 2015](10-27-2015-meeting-notes)
