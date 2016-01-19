@@ -7,7 +7,7 @@
  * https://github.com/gios-asu/search-api/issues/35 - @jkarner 
 * What is @kenprice and @iajohns1 working on?
 * are there tasks left to get the whole workflow working? [docs](https://github.com/gios-asu/search-api/wiki/documentation)
-
+* Workload planning for the semester - more papers and presentations
 
 # Next Meeting
 * end to end functionality
