@@ -6,6 +6,7 @@
  * https://github.com/gios-asu/search-api/pull/45 - @trojchanakasetchai
  * https://github.com/gios-asu/search-api/issues/35 - @jkarner 
 * What is @kenprice and @iajohns1 working on?
+* are there tasks left to get the whole workflow working? [docs](https://github.com/gios-asu/search-api/wiki/documentation)
 
 
 # Next Meeting
