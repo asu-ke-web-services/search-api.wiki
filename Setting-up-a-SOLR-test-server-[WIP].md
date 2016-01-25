@@ -1,6 +1,80 @@
 # Installing SOLR
 [Follow this tutorial, up to and including step 2.](https://www.digitalocean.com/community/tutorials/how-to-install-solr-5-2-1-on-ubuntu-14-04)
 
+# Sample schema and config
+`schema.xml`
+
+```
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<schema name="gios-asu" version="0.1">
+
+  <fields>
+    <field name="id" type="uuid" indexed="true" stored="true" required="true"/>
+    <field name="title" type="textgen" indexed="true" stored="true"/>
+
+    <!-- ATTRIBUTION -->
+    <!-- textgen tokenizes at whilespace, will catenate words and split on case change when
+          indexed and queried. So a query for "Augustus DeMorgan" and "Augustus De-Morgan" 
+          will both be a match for Augustus De Morgan
+    -->
+    <field name="authors" type="textgen" indexed="true" stored="true" multiValued="true"/>
+    <field name="contributors" type="textgen" indexed="true" stored="true" multiValued="true"/>
+    <field name="organizations" type="textgen" indexed="true" stored="true" multiValued="true"/>
+
+    <!-- SPATIAL AND TEMPORAL COVERAGE -->
+    <field name="dates" type="DateRangeField" indexed="true" stored="true" multiValued="true"/>
+    <field name="locations" type="location" indexed="true" stored="true" multiValued="true"/>
+    <field name="location_names" type="textgen" indexed="true" stored="true" multiValued="true"/>
+
+    <!-- document body should use a special type of class solr.TextField so analyzers can
+       be used -->
+    <field name="body" type="document_body" indexed="true" stored="true"/>
+
+    <field name="publication_date" type="DateRangeField" indexed="true" stored="true"/>
+
+    <!-- collection of all fields; not stored. may be useful for querying -->
+    <field name="collector" type="textgen" indexed="true" stored="false" multiValued="true"/>
+  </fields>
+
+  <!-- may simplify some queries to combine fields into one -->
+  <copyField source="title"               dest="collector"/>
+  <copyField source="authors"             dest="collector"/>
+  <copyField source="contributors"        dest="collector"/>
+  <copyField source="body"                dest="collector"/>
+  <copyField source="organizations"        dest="collector"/>
+  <copyField source="location_names"    dest="collector"/>
+
+  <fieldType name="uuid" class="solr.UUIDField" indexed="true" />
+
+  <!-- SPATIAL AND TEMPORAL COVERAGE -->
+  <fieldType name="DateRangeField" class="solr.DateRangeField"/>
+  <fieldType name="location" class="solr.LatLonType" subFieldSuffix="_coordinate"/>
+
+  <!-- custom type for document body -->
+  <fieldType name="document_body" class="solr.TextField"/>
+
+  <fieldType name="textgen" class="solr.TextField" positionIncrementGap="100">
+    <analyzer type="index">
+      <tokenizer class="solr.WhitespaceTokenizerFactory"/>
+      <filter class="solr.StopFilterFactory" ignoreCase="true" words="stopwords.txt" enablePositionIncrements="true" />
+      <filter class="solr.WordDelimiterFilterFactory" generateWordParts="1" generateNumberParts="1" catenateWords="1" catenateNumbers="1" catenateAll="0" splitOnCaseChange="0"/>
+      <filter class="solr.LowerCaseFilterFactory"/>
+    </analyzer>
+    <analyzer type="query">
+      <tokenizer class="solr.WhitespaceTokenizerFactory"/>
+      <filter class="solr.SynonymFilterFactory" synonyms="synonyms.txt" ignoreCase="true" expand="true"/>
+      <filter class="solr.StopFilterFactory"
+              ignoreCase="true"
+              words="stopwords.txt"
+              enablePositionIncrements="true"
+              />
+      <filter class="solr.WordDelimiterFilterFactory" generateWordParts="1" generateNumberParts="1" catenateWords="0" catenateNumbers="0" catenateAll="0" splitOnCaseChange="0"/>
+      <filter class="solr.LowerCaseFilterFactory"/>
+    </analyzer>
+  </fieldType>
+</schema>
+```
 
 # Creating A Collection
 1. Navigate to `/var/solr`
