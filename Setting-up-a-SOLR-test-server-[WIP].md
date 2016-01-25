@@ -9,7 +9,20 @@
 5. In the `conf` directory, create two files, `schema.xml` and `solrconfig.xml`. Use these to configure your core and define your schema.
 6. In your browser, navigate to `http://YOUR_IP_HERE:8983/solr`.
 7. Under Core Admin, click 'Add Core'. Pick whatever name you want, but make sure you specify instanceDir so that it matches the `corenamehere` you created in step 3. In the screen shot below, I created a directory `test` for my core, so I specify `test` as my instanceDir.
+
 ![](http://ibin.co/2Ud3c2vLxBKY)
+
+8. If successful, you should see something like this:
+
+![](http://ibin.co/2UdC8Wj1MA1v)
+
+# Creating Test Data
+The following instructions are for populating test data manually.
+
+1. Navigate to the SOLR admin page.
+
+2. Select the core you created from the last section using the Core Selector dropdown.
+![](http://ibin.co/2UdDvg0AxGkq)
 
 
 # Sample schema and config
