@@ -38,6 +38,19 @@ Here's an example input:
 ```
 Click "Submit Document", and hope that the submission is successful. You should be given a success message like the one seen in the screen shot above. Refer to `schema.xml` for the names of fields.
 
+# Test Query
+1. Select the core you want to work with.
+
+2. In the options, click "Query".
+
+3. Replace "*:*" in the `q` textarea field with your SOLR query string, then click Execute Query. In the screen show below, I executed a query with the query string `collector:mistaken`, which searches for the keyword "mistaken" in all of the text fields of each document.
+
+![](http://ibin.co/2UdPJbLsK2xp)
+
+`collector` is defined in my `schema.xml`. It's just a field used during query-time to conveniently search all text fields.
+
+Happy searching!
+
 # Sample schema and config
 ## schema.xml
 
