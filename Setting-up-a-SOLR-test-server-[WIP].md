@@ -2,7 +2,7 @@
 [Follow this tutorial, up to and including step 2.](https://www.digitalocean.com/community/tutorials/how-to-install-solr-5-2-1-on-ubuntu-14-04)
 
 # Sample schema and config
-`schema.xml`
+## schema.xml
 
 ```
 <?xml version="1.0" encoding="UTF-8" ?>
