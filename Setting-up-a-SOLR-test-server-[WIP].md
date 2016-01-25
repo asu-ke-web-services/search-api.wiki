@@ -34,7 +34,7 @@ The following instructions are for populating test data manually.
 <schema name="gios-asu" version="0.1">
 
   <fields>
-    <field name="id" type="uuid" indexed="true" stored="true" required="true"/>
+    <field name="id" type="text" indexed="true" stored="true" required="true"/>
     <field name="title" type="textgen" indexed="true" stored="true"/>
 
     <!-- ATTRIBUTION -->
@@ -69,7 +69,7 @@ The following instructions are for populating test data manually.
   <copyField source="organizations"        dest="collector"/>
   <copyField source="location_names"    dest="collector"/>
 
-  <fieldType name="uuid" class="solr.UUIDField" indexed="true" />
+  <fieldType name="text" class="solr.TextField" sortMissingLast="true" omitNorms="true"/>
 
   <!-- SPATIAL AND TEMPORAL COVERAGE -->
   <fieldType name="DateRangeField" class="solr.DateRangeField"/>
