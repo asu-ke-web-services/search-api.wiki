@@ -14,6 +14,7 @@ This page contains links and tutorials on many aspects of the development proces
 
 # Design Patterns - [Software Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern)
  * The most useful patterns to know for this project: Strategy, Factory, Singleton, Facade, Chain of Responsibility
+ * [A good PHP repo on implementing design patterns](https://github.com/domnikl/DesignPatternsPHP)
  * [Javascript Design Patters Book](http://addyosmani.com/resources/essentialjsdesignpatterns/book/)
  * [A good simple explanation of the different design patters](http://www.mcdonaldland.info/files/designpatterns/designpatternscard.pdf)
  * [Dependency diagram for design patterns](https://cloud.githubusercontent.com/assets/295804/10431641/0cfee04c-70bb-11e5-8529-40043b2a911b.png): Helps to know which ones to learn first
