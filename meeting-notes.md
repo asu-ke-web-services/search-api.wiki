@@ -1,3 +1,4 @@
+* [January 26, 2016](01-26-2016-meeting-notes)
 * [January 19, 2016](01-19-2016-meeting-notes)
 * [December 3, 2015](12-03-2015-meeting-notes)
 * [November 19, 2015](11-19-2015-meeting-notes)
