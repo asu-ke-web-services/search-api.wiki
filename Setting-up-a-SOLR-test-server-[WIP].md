@@ -104,13 +104,21 @@ The following instructions are for populating test data manually.
 ```
 <?xml version="1.0" encoding="UTF-8" ?>
 <config>
-<luceneMatchVersion>LUCENE_43</luceneMatchVersion>
-<requestDispatcher handleSelect="false">
-<httpCaching never304="true" />
-</requestDispatcher>
-<requestHandler name="/select" class="solr.SearchHandler" />
-<requestHandler name="/update" class="solr.UpdateRequestHandler" />
-<requestHandler name="/admin" class="solr.admin.AdminHandlers" />
-<requestHandler name="/analysis/field" class="solr.FieldAnalysisRequestHandler" startup="lazy" />
+  <luceneMatchVersion>LUCENE_43</luceneMatchVersion>
+  <requestDispatcher handleSelect="false">
+    <httpCaching never304="true" />
+  </requestDispatcher>
+  <requestHandler name="/select" class="solr.SearchHandler" />
+  <requestHandler name="/update" class="solr.UpdateRequestHandler" />
+  <requestHandler name="/admin" class="solr.admin.AdminHandlers" />
+  <requestHandler name="/analysis/field" class="solr.FieldAnalysisRequestHandler" startup="lazy" />
+
+  <updateRequestProcessorChain>
+   <processor class="solr.UUIDUpdateProcessorFactory">
+     <str name="fieldName">id</str>
+   </processor>
+   <processor class="solr.LogUpdateProcessorFactory" />
+   <processor class="solr.RunUpdateProcessorFactory" />
+  </updateRequestProcessorChain>
 </config>
 ```
