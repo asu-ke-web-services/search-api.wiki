@@ -12,7 +12,7 @@
 
 ![](http://ibin.co/2Ud3c2vLxBKY)
 
-8. If successful, you should see something like this:
+If successful, you should see something like this:
 
 ![](http://ibin.co/2UdC8Wj1MA1v)
 
