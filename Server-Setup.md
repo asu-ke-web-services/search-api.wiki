@@ -40,3 +40,9 @@ This is a low-powered machine for testing, [adding swap](https://www.digitalocea
 ## Installing SOLR
 - install java
     - `sudo yum install java-1.8.0-openjdk.x86_64`
+- create SOLR user
+    - `adduser solr`
+- get the latest version of [Apache Solr](https://www.apache.org/dyn/closer.lua/lucene/solr/5.4.1) by following the mirror and download the latest
+    - `cd /opt` `sudo wget http://mirrors.advancedhosters.com/apache/lucene/solr/5.4.1/solr-5.4.1.tgz`
+- Extract and install
+    - `sudo tar -zxvf solr-5.4.1.tgz`
