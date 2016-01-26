@@ -38,3 +38,5 @@ This is a low-powered machine for testing, [adding swap](https://www.digitalocea
 ## Set up SSL Certificates & Configure Nginx
 
 ## Installing SOLR
+- install java
+    - `sudo yum install java-1.8.0-openjdk.x86_64`
