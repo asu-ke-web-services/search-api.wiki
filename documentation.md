@@ -1,7 +1,7 @@
 # Updated Design (First semester)
 The design had been through multiple iterations throughout the first semester. The current class diagram can be found on [gliffy](https://www.gliffy.com/go/html5/9344405?toke=&app=1b5094b0-6042-11e2-bcfd-0800200c9a66&dev=false).
 
-![](http://ibin.co/2V3swx5i2EHB)
+[![](http://ibin.co/2V3swx5i2EHB)](https://camo.githubusercontent.com/48ba6f6316cb3155b949f865ad4793e16e7f1806/687474703a2f2f6962696e2e636f2f325633737778356932454842)
 
 # Initial Design
 
