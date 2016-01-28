@@ -1,3 +1,8 @@
+# Updated Design (First semester)
+The design had been through multiple iterations throughout the first semester. The current class diagram can be found on [gliffy](https://www.gliffy.com/go/html5/9344405?toke=&app=1b5094b0-6042-11e2-bcfd-0800200c9a66&dev=false).
+
+![](http://ibin.co/2V3swx5i2EHB)
+
 # Initial Design
 
 The search engine will take in a `Request` and return a `Response`. The api will always return a `Response`. The api should never fail to return a `Reponse`.
