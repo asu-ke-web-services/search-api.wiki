@@ -148,5 +148,7 @@ Happy searching!
    <processor class="solr.LogUpdateProcessorFactory" />
    <processor class="solr.RunUpdateProcessorFactory" />
   </updateRequestProcessorChain>
+
+  <maxDocs>1000</maxDocs>
 </config>
 ```
