@@ -1,0 +1,4 @@
+# Agenda 
+* Milestones almost complete? [end to end functionality](https://github.com/gios-asu/search-api/milestones/End%20to%20End%20functionality)
+* How is the project going? 
+* questions?
